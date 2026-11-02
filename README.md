@@ -9,7 +9,7 @@ Fudan University &nbsp;·&nbsp; Renmin University of China
 
 <sup>\*</sup>Equal contribution
 
-![Paper](https://img.shields.io/badge/Paper-coming%20soon-b31b1b)
+[![arXiv](https://img.shields.io/badge/arXiv-2609.35290-b31b1b)](https://arxiv.org/abs/2609.35290)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab)
 
 </div>
@@ -124,10 +124,13 @@ appendix; the evolution query follows the appendix template section by section.
 
 ```bibtex
 @misc{dou2026evoin,
-  title  = {EvoIn: Bridging Evolution and Internalization for Agent Fine-Tuning},
-  author = {Dou, Shihan and Liu, Shaofan and Lu, Zhonghang and Lin, Jiahang and Liu, Shichun and
-            Wang, Binghai and Jin, Jiajie and Dong, Guanting and Gui, Tao and Zhang, Qi and
-            Huang, Xuanjing},
-  year   = {2026}
+  title         = {EvoIn: Bridging Evolution and Internalization for Agent Fine-Tuning},
+  author        = {Dou, Shihan and Liu, Shaofan and Lu, Zhonghang and Lin, Jiahang and Liu, Shichun and
+                   Wang, Binghai and Jin, Jiajie and Dong, Guanting and Gui, Tao and Zhang, Qi and
+                   Huang, Xuanjing},
+  year          = {2026},
+  eprint        = {2609.35290},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2609.35290}
 }
 ```
